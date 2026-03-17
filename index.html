@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 dark:bg-gray-800 min-h-screen p-8">
+
+  <header class="mb-12 text-center">
+    <h1 class="text-3xl font-bold text-gray-900 dark:text-white">My Portfolio</h1>
+    <p class="text-gray-600 dark:text-gray-300 mt-2">Showcasing my Data & Dashboard Projects</p>
+  </header>
+
+  <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Project Card: Logistics CRM Demo -->
+    <div class="bg-white dark:bg-gray-900 p-6 rounded-lg shadow-md border border-gray-200 dark:border-gray-700 transition hover:shadow-lg">
+      <img src="images/CRM Dashboard .png" alt="CRM Dashboard Preview" class="rounded-md mb-4">
+      <h3 class="text-xl font-semibold text-gray-800 dark:text-white mb-2">
+        Logistics CRM Demo
+      </h3>
+      <p class="text-gray-600 dark:text-gray-300 mb-4">
+        Interactive CRM dashboard built using Power BI with mock logistics leads and deal data. Visualizes leads by status and deal value by industry.
+      </p>
+      <a href="https://app.powerbi.com/groups/me/reports/f7dcb770-f0c4-44ea-9e52-c2fb1ebacc79/ecd1fb5228065b3684a8?experience=power-bi" 
+         target="_blank" 
+         class="inline-block bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold px-4 py-2 rounded-md transition">
+        View Live Dashboard
+      </a>
+    </div>
+
+  </main>
+
+</body>
+</html>
